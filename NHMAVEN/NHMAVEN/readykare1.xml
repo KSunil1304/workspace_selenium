@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+     <class name="ReadyKare.ASM_Doctormasters"/>
+      <class name="ReadyKare.AM_Unassigned_Camps"/>
+      <class name="ReadyKare.AM_ReportsModule"/>
+      <class name="ReadyKare.ASM_ReportsModule"/>
+      <class name="ReadyKare.AM_Devices"/>
+      <class name="ReadyKare.Checkin_Checkout_Case1"/>
+      <class name="ReadyKare.Staffmember"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

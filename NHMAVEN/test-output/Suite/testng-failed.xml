@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="Doctor.CalendarViewAndListView">
+        <methods>
+          <include name="quit"/>
+          <include name="login"/>
+          <include name="Filters"/>
+        </methods>
+      </class> <!-- Doctor.CalendarViewAndListView -->
+      <class name="ReadyKare.Checkin_Checkout_Case1">
+        <methods>
+          <include name="Campcreate"/>
+          <include name="beforeTest"/>
+          <include name="afterTest"/>
+        </methods>
+      </class> <!-- ReadyKare.Checkin_Checkout_Case1 -->
+      <class name="ReadyKare.ASM_Doctormasters">
+        <methods>
+          <include name="Close"/>
+          <include name="Login"/>
+          <include name="Doctorassign"/>
+        </methods>
+      </class> <!-- ReadyKare.ASM_Doctormasters -->
+      <class name="ReadyKare.AM_Unassigned_Camps">
+        <methods>
+          <include name="Close"/>
+          <include name="Login"/>
+          <include name="Unassignedcamps"/>
+        </methods>
+      </class> <!-- ReadyKare.AM_Unassigned_Camps -->
+      <class name="ReadyKare.AM_ReportsModule">
+        <methods>
+          <include name="Close"/>
+          <include name="InventoryReport"/>
+          <include name="Login"/>
+          <include name="DoctorReports"/>
+          <include name="NoCampsReport"/>
+        </methods>
+      </class> <!-- ReadyKare.AM_ReportsModule -->
+      <class name="ReadyKare.ASM_ReportsModule">
+        <methods>
+          <include name="InventoryReport"/>
+          <include name="Close"/>
+          <include name="Login"/>
+        </methods>
+      </class> <!-- ReadyKare.ASM_ReportsModule -->
+      <class name="Billing.Billing_TestNG">
+        <methods>
+          <include name="Dueamountreport"/>
+          <include name="Doctorwisereport"/>
+          <include name="Promocodetracking"/>
+          <include name="close"/>
+          <include name="Patientwisereport"/>
+          <include name="login"/>
+        </methods>
+      </class> <!-- Billing.Billing_TestNG -->
+      <class name="Reports.Reports_TestNG">
+        <methods>
+          <include name="Consultations"/>
+          <include name="DashboardFilters"/>
+          <include name="Formsreport"/>
+          <include name="Pharmacy"/>
+          <include name="Recommendations1"/>
+          <include name="close"/>
+          <include name="Referrals"/>
+          <include name="Masterdatafilters"/>
+          <include name="ReportsBreakupamount"/>
+          <include name="Patients"/>
+          <include name="Corporates"/>
+          <include name="Leads"/>
+          <include name="Programutilization"/>
+          <include name="MyActivity"/>
+          <include name="Carts"/>
+          <include name="login"/>
+        </methods>
+      </class> <!-- Reports.Reports_TestNG -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
